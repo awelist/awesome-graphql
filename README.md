@@ -79,6 +79,7 @@ Utilities that support GraphQL development and exploration.
 - [Apollo Sandbox](https://www.apollographql.com/docs/graphos/explorer/) — Browser-based GraphQL API explorer.
 - [Altair GraphQL Client](https://altairgraphql.dev/) — Cross-platform GraphQL client and IDE.
 - [Insomnia](https://insomnia.rest/) — API client supporting GraphQL development workflows.
+- [Mongrel](https://www.visorcraft.com/mongrel) — Desktop workbench with a GraphQL API client.
 - [Postman](https://www.postman.com/) — API platform with GraphQL support.
 - [GraphQL Voyager](https://github.com/APIs-guru/graphql-voyager) — Visual exploration tool for GraphQL schemas.
 
