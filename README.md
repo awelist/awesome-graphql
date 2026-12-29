@@ -4,6 +4,14 @@
 
 [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
+> A curated list of GraphQL frameworks, servers, clients, tooling, gateways, schema management platforms, educational resources, and community projects.
+
+GraphQL has become one of the most widely adopted technologies for building flexible APIs and modern application architectures. It enables developers to efficiently query and manage data across web, mobile, cloud, and distributed systems.
+
+This list is intended for software developers, API architects, DevOps engineers, platform teams, technical leaders, and students working with GraphQL technologies.
+
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+
 ## Table of Contents
 
 - [Servers & Frameworks](#servers-frameworks)
@@ -19,14 +27,6 @@
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contribute](#contribute)
 - [License](#license)
-
-> A curated list of GraphQL frameworks, servers, clients, tooling, gateways, schema management platforms, educational resources, and community projects.
-
-GraphQL has become one of the most widely adopted technologies for building flexible APIs and modern application architectures. It enables developers to efficiently query and manage data across web, mobile, cloud, and distributed systems.
-
-This list is intended for software developers, API architects, DevOps engineers, platform teams, technical leaders, and students working with GraphQL technologies.
-
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
 ## Servers & Frameworks
 
