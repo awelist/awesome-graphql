@@ -2,7 +2,7 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
 > A curated list of GraphQL frameworks, servers, clients, tooling, gateways, schema management platforms, educational resources, and community projects.
 
@@ -10,7 +10,7 @@ GraphQL has become one of the most widely adopted technologies for building flex
 
 This list is intended for software developers, API architects, DevOps engineers, platform teams, technical leaders, and students working with GraphQL technologies.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -131,10 +131,10 @@ Organizations and communities supporting GraphQL development.
 
 ## Related Awesome Lists
 
-- [Awesome APIs](https://github.com/brandonhimpfen/awesome-apis) — Public APIs and API-related resources.
-- [Awesome DevOps](https://github.com/brandonhimpfen/awesome-devops) — Tools and resources for DevOps practitioners.
-- [Awesome Node.js](https://github.com/brandonhimpfen/awesome-nodejs) — Curated Node.js ecosystem resources.
-- [Awesome TypeScript](https://github.com/brandonhimpfen/awesome-typescript) — TypeScript libraries, frameworks, and tools.
+- [Awesome APIs](https://github.com/awelist/awesome-apis) — Public APIs and API-related resources.
+- [Awesome DevOps](https://github.com/awelist/awesome-devops) — Tools and resources for DevOps practitioners.
+- [Awesome Node.js](https://github.com/awelist/awesome-nodejs) — Curated Node.js ecosystem resources.
+- [Awesome TypeScript](https://github.com/awelist/awesome-typescript) — TypeScript libraries, frameworks, and tools.
 
 ## Contribute
 
